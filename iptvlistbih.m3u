@@ -437,9 +437,6 @@ https://radio.laktasiturizam.org/live
 #EXTINF:-1 radio="true" tvg-id="RadioGradiska" tvg-name="Radio Gradiska" group-title="BiH" tvg-logo="https://i.imgur.com/DtNCTvn.png",Radio Gradiska
 https://nl1.streamingpulse.com/ssl/RadioGradiska
 
-#EXTINF:-1 radio="true" tvg-id="radiocarsijasarajevo" tvg-name="Radio Carsija Sarajevo" group-title="BiH" tvg-logo="https://i.imgur.com/nVi2hhV.png",Radio Carsija Sarajevo
-https://cast2.name.ba/proxy/nedim/
-
 #EXTINF:-1 radio="true" tvg-id="antenasarajevo" tvg-name="Antena Sarajevo" group-title="BiH" tvg-logo="https://i.imgur.com/a98ITxy.png",Antena Sarajevo
 https://stream.rsgmedia.ba/listen/antena_sarajevo/radio.mp3
 
